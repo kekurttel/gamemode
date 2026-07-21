@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=GameMode
+Comment=KDE Game Mode — oyun sirasinda kisayollari ve efektleri devre disi birakir
+Exec=QT_QPA_PLATFORM=wayland python3 ~/.local/share/gamemode/gamemode/main.py
+Icon=~/.local/share/gamemode/gamemode/resources/icon.svg
+Terminal=false
+Type=Application
+Categories=Game;Utility;
+StartupNotify=false
+X-KDE-StartupNotify=false
